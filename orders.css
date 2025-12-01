@@ -1,0 +1,18 @@
+.orders-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 1rem;
+    
+    
+}
+
+#order-name {
+    font-size: 2rem;
+
+}
+#order-quantity{
+    font-size: 2rem;
+}

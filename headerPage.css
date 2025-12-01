@@ -1,0 +1,53 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-size: 62.5%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+h1{
+    font-size: 2.6rem;
+}
+
+p,a,button{
+    font-size: 1.6rem;
+}
+
+#shop-logo {
+    width: 1rem;
+    height: 1rem;
+    border-radius: 50%;
+}
+#profile-logo {
+    width: 5rem;
+    height: 5rem;
+    border-radius: 3px;
+
+}
+.shop-heading {
+    font-size: 3.6rem;
+}
+
+
+
+#shop-logo:hover, #profile-logo:hover{
+    transform: scale(1.05);
+
+}
+
+.head-section{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    align-items: center;
+    padding: 16px 10px;
+    background-color: #5d15d9dd;
+    color: white;
+  
+}
+
+
+
+

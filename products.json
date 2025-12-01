@@ -1,0 +1,107 @@
+{
+  "products": [
+    {
+      "image": "./profile-logo.png",
+      "name": "Bowl",
+      "quantity": 10
+    },
+    {
+      "image": "./orders-logo.png",
+      "name": "Spoon",
+      "quantity": 18
+    },
+    {
+      "image": "./analysis-logo.png",
+      "name": "Plate",
+      "quantity": 17
+    },
+    {
+      "image": "./agency-logo.png",
+      "name": "Cup",
+      "quantity": 6
+    },
+    {
+      "image": "./orders-logo.png",
+      "name": "Spoon",
+      "quantity": 18
+    },
+    {
+      "image": "./analysis-logo.png",
+      "name": "Plate",
+      "quantity": 17
+    },
+    {
+      "image": "./agency-logo.png",
+      "name": "Cup",
+      "quantity": 6
+    },
+    {
+      "image": "./orders-logo.png",
+      "name": "Spoon",
+      "quantity": 18
+    },
+    {
+      "image": "./analysis-logo.png",
+      "name": "Plate",
+      "quantity": 17
+    },
+    {
+      "image": "./agency-logo.png",
+      "name": "Cup",
+      "quantity": 6
+    },
+    {
+      "image": "./orders-logo.png",
+      "name": "Spoon",
+      "quantity": 18
+    },
+    {
+      "image": "./analysis-logo.png",
+      "name": "Plate",
+      "quantity": 17
+    },
+    {
+      "image": "./agency-logo.png",
+      "name": "Cup",
+      "quantity": 6
+    }
+  ],
+  "orders": [
+    {
+      "image": "./agency-logo.png",
+      "name": "Cup",
+      "quantity": 6,
+      "agency" : "Dhaval Steel House"
+    },
+    {
+      "image": "./profile-logo.png",
+      "name": "Bowl",
+      "quantity": 3,
+      "agency" : "Dhaval Steel House"
+    },
+    {
+      "image": "./agency-logo.png",
+      "name": "Cup",
+      "quantity": 6,
+      "agency" : "Dhaval Steel House"
+    },
+    {
+      "image": "./profile-logo.png",
+      "name": "Bowl",
+      "quantity": 3,
+      "agency" : "Ronak Enterprises"
+    },
+    {
+      "image": "./agency-logo.png",
+      "name": "Cup",
+      "quantity": 6,
+      "agency" : "Ambika Agency"
+    },
+    {
+      "image": "./profile-logo.png",
+      "name": "Bowl",
+      "quantity": 3,
+      "agency" : "Rinku Appliances"
+    }
+  ]
+}
